@@ -57,7 +57,7 @@ export function DemoSwapCard() {
 
   return (
     <div className="w-[520px] max-w-full rounded-[33.5px] bg-[linear-gradient(160deg,rgba(255,122,69,.6),rgba(226,232,240,.9)_30%,rgba(226,232,240,.9)_70%,rgba(168,85,247,.45))] p-[1.5px] shadow-[0_50px_100px_-40px_rgba(255,46,0,.4),0_16px_40px_-20px_rgba(15,23,42,.18)]">
-      <div className="flex flex-col gap-2.5 rounded-[32px] bg-white px-3 pb-3 pt-[26px] text-left">
+      <div className="flex flex-col gap-2.5 rounded-[32px] bg-white px-3 pb-3 pt-[26px] text-left max-sm:px-2 max-sm:pb-2 max-sm:pt-5">
         <div className="flex items-center justify-between px-4 pb-2">
           <span className="text-[22px] font-semibold">Swap</span>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#64748B" strokeWidth="1.8" aria-hidden="true">
@@ -67,18 +67,18 @@ export function DemoSwapCard() {
           </svg>
         </div>
 
-        <div className="flex items-start justify-between gap-3 rounded-3xl border border-[#EDF1F7] bg-[#F4F6FA] px-[22px] pb-[18px] pt-[22px]">
+        <div className="flex items-start justify-between gap-3 rounded-3xl border border-[#EDF1F7] bg-[#F4F6FA] px-[22px] pb-[18px] pt-[22px] max-sm:px-3.5">
           <span className="flex min-w-0 flex-col gap-1.5">
-            <span className="text-[44px] font-bold leading-none tracking-[-.03em] tabular-nums">{eth(quote.totalETH)}</span>
+            <span className="text-[44px] font-bold leading-none tracking-[-.03em] tabular-nums max-sm:text-[clamp(22px,7.6vw,30px)]">{eth(quote.totalETH)}</span>
             <span className="text-[15px] text-slate-500">{usd(quote.totalETH * ETH_USD)}</span>
           </span>
           <span className="flex shrink-0 flex-col items-end gap-2.5">
-            <span className="flex items-center gap-2.5 rounded-full bg-white py-1.5 pl-1.5 pr-3.5 text-lg font-semibold shadow-[0_2px_8px_rgba(15,23,42,.1)]">
+            <span className="flex items-center gap-2.5 rounded-full bg-white py-1.5 pl-1.5 pr-3.5 text-lg font-semibold max-sm:gap-2 max-sm:pr-2.5 max-sm:text-base shadow-[0_2px_8px_rgba(15,23,42,.1)]">
               <img src="/tokens/eth.svg" alt="" className="h-[34px] w-[34px] rounded-full" />
               ETH
               <Chevron />
             </span>
-            <span className="whitespace-nowrap text-sm text-slate-500">Balance: {ETH_BALANCE} ETH</span>
+            <span className="whitespace-nowrap text-sm text-slate-500 max-sm:text-xs">Balance: {ETH_BALANCE} ETH</span>
           </span>
         </div>
 
@@ -90,14 +90,14 @@ export function DemoSwapCard() {
           </span>
         </div>
 
-        <div className="flex flex-col gap-3.5 rounded-3xl border border-[#EDF1F7] bg-[#F4F6FA] px-[22px] pb-5 pt-[22px]">
+        <div className="flex flex-col gap-3.5 rounded-3xl border border-[#EDF1F7] bg-[#F4F6FA] px-[22px] pb-5 pt-[22px] max-sm:px-3.5">
           <div className="flex items-start justify-between gap-3">
             <span className="flex flex-col gap-1.5">
-              <span className="text-[44px] font-bold leading-none tracking-[-.03em]">{count}</span>
-              <span className="text-[15px] text-slate-500">{count} NFTs</span>
+              <span className="text-[44px] font-bold leading-none tracking-[-.03em] max-sm:text-[clamp(22px,7.6vw,30px)]">{count}</span>
+              <span className="whitespace-nowrap text-[15px] text-slate-500">{count} NFTs</span>
             </span>
             <span className="flex shrink-0 flex-col items-end gap-2.5">
-              <span className="flex items-center gap-2.5 rounded-full bg-white py-1.5 pl-1.5 pr-3.5 text-lg font-semibold shadow-[0_2px_8px_rgba(15,23,42,.1)]">
+              <span className="flex items-center gap-2.5 rounded-full bg-white py-1.5 pl-1.5 pr-3.5 text-lg font-semibold max-sm:gap-2 max-sm:pr-2.5 max-sm:text-base shadow-[0_2px_8px_rgba(15,23,42,.1)]">
                 <NeonKoiLogo className="h-[34px] w-[34px] rounded-[10px]" />
                 Neon Koi
                 <Chevron />
@@ -105,8 +105,8 @@ export function DemoSwapCard() {
               <span className="text-sm text-slate-500">Balance: 3</span>
             </span>
           </div>
-          <div className="mt-1 grid grid-cols-[1fr_auto_1fr] items-center">
-            <span />
+          <div className="mt-1 grid grid-cols-[1fr_auto_1fr] items-center max-sm:grid-cols-[auto_1fr]">
+            <span className="max-sm:hidden" />
             <span className="flex items-center gap-2 whitespace-nowrap text-base font-semibold text-snf">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
                 <rect x="3" y="3" width="7" height="7" rx="1.5" />
@@ -151,7 +151,7 @@ export function DemoSwapCard() {
           </div>
         </div>
 
-        <div className="flex items-center justify-between gap-2.5 rounded-[20px] border border-[#EDF1F7] py-2.5 pl-4 pr-2.5">
+        <div className="flex items-center justify-between gap-2.5 max-sm:flex-wrap rounded-[20px] border border-[#EDF1F7] py-2.5 pl-4 pr-2.5">
           <span className="flex items-center gap-2.5 whitespace-nowrap text-base font-semibold">
             <span className="flex">
               <img src="/tokens/eth.svg" alt="" className="h-7 w-7 rounded-full border-2 border-white" />
@@ -165,7 +165,7 @@ export function DemoSwapCard() {
                 key={label}
                 type="button"
                 onClick={() => setMode(i)}
-                className={`whitespace-nowrap rounded-full px-3.5 py-[7px] text-sm font-semibold ${
+                className={`whitespace-nowrap rounded-full px-3.5 py-[7px] text-sm font-semibold max-md:min-h-9 ${
                   mode === i ? 'bg-white text-ink shadow-[0_1px_3px_rgba(15,23,42,.12)]' : 'text-slate-500'
                 }`}
               >
@@ -175,7 +175,7 @@ export function DemoSwapCard() {
           </span>
         </div>
 
-        <div className="flex items-center justify-between rounded-[20px] border border-[#EDF1F7] px-4 py-3.5 text-[15px] text-slate-600">
+        <div className="flex items-center justify-between rounded-[20px] border border-[#EDF1F7] px-4 py-3.5 text-[15px] text-slate-600 max-sm:text-[13px]">
           <span className="tabular-nums">1 NEONKOI ≈ {eth(quote.avgPerNFT)} ETH</span>
           <span className={`flex items-center gap-2 font-semibold tabular-nums ${impactTone(quote.priceImpact)}`} title="Price impact">
             {quote.priceImpact.toFixed(2)}%

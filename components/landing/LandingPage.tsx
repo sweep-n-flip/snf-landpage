@@ -25,7 +25,7 @@ export function LandingPage({ version }: LandingPageProps) {
       <SplashIntro />
 
       <header className="sticky top-0 z-10 h-[72px] border-b border-ink/[.08] bg-canvas/75 backdrop-blur-md">
-        <div className="mx-auto flex h-full max-w-[1200px] items-center justify-between gap-4 px-6">
+        <div className="mx-auto flex h-full max-w-[1200px] items-center justify-between gap-4 px-6 max-sm:px-4">
           <Wordmark />
           <LaunchButton />
         </div>
@@ -43,7 +43,7 @@ export function LandingPage({ version }: LandingPageProps) {
         </p>
       </section>
 
-      <section id="demo" className="relative mx-auto flex max-w-[1200px] justify-center px-6 pt-14">
+      <section id="demo" className="relative mx-auto flex max-w-[1200px] justify-center px-6 pt-14 max-md:px-4 max-md:pt-10">
         <DemoVideo />
       </section>
 

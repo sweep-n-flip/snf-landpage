@@ -8,7 +8,7 @@ export function LaunchButton({ size = 'md' }: LaunchButtonProps) {
   const sizing =
     size === 'lg'
       ? 'h-[60px] w-full justify-center rounded-[20px] text-xl hover:-translate-y-0.5'
-      : 'h-[42px] px-[18px] rounded-xl text-sm'
+      : 'h-[42px] shrink-0 px-[18px] rounded-xl text-sm'
   return (
     <a
       href={LINKS.launchApp}

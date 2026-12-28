@@ -8,7 +8,7 @@ const SOCIAL = [
   { label: 'Get in contact', href: LINKS.contact },
 ] as const
 
-const linkClass = 'text-sm text-ink transition-colors hover:text-snf'
+const linkClass = 'pointer-coarse:-my-1 pointer-coarse:py-2.5 text-sm text-ink transition-colors hover:text-snf'
 const headingClass = 'text-xs font-bold tracking-[.08em] text-slate-500'
 
 export function LandingFooter({ developerResources }: { developerResources: boolean }) {
@@ -62,7 +62,7 @@ export function LandingFooter({ developerResources }: { developerResources: bool
       </div>
       <div className="mx-auto flex max-w-[1200px] flex-wrap justify-between gap-3 border-t border-slate-100 px-6 pb-7 pt-[18px] text-[13px] text-slate-400">
         <span>© {year} Sweep n&apos; Flip. All rights reserved.</span>
-        <a href={LINKS.legal} target="_blank" rel="noopener noreferrer" className="text-slate-500 transition-colors hover:text-snf">
+        <a href={LINKS.legal} target="_blank" rel="noopener noreferrer" className="text-slate-500 transition-colors hover:text-snf pointer-coarse:-my-2 pointer-coarse:py-2.5">
           Terms of Service &amp; Privacy Policy
         </a>
       </div>
